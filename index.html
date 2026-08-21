@@ -12,7 +12,7 @@
 <meta content="website" property="og:type"/>
 <meta content="Sahab Voyages" property="og:site_name"/>
 <meta content="Sahab Voyages | Agence de voyage au Maroc – Omra, Hajj, Visas &amp; Voyages" property="og:title"/>
-<meta content="Agence Sahab Voyages à Casablanca : Omra, Hajj, visas, billets, hôtels et circuits touristiques au départ du Maroc." property="og:description"/>
+<meta content="Agence Sahab Voyages à Casablanca : Omra, Hajj, visas, billets, hôtels et circuits touristiques au départ du Maroc." property="og:deion"/>
 <meta content="https://res.cloudinary.com/dkusr0hu1/image/upload/v1766748193/LOGO_SAHAB_cr3qjr.png" property="og:image"/>
 <link href="https://res.cloudinary.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -560,6 +560,23 @@ body { min-height: 100vh; }
 .nav-link-active::after { content:""; position:absolute; left:0; right:0; bottom:-10px; height:3px; background:var(--sahab-gold); border-radius:999px; }
 @media (max-width:768px){ .page-main{padding-top:8rem;} .nav-link-active::after{display:none;} }
 
+    <!-- ✅ Google Analytics (ضع معرفك الحقيقي هنا) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=M2cRiZVGpPkrcR8Yw1rirkBmapxAKy7JDsaDyZmTuwY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'M2cRiZVGpPkrcR8Yw1rirkBmapxAKy7JDsaDyZmTuwY'); // ← استبدل بمعرفك
+        function trackEvent(eventName) {
+            if (typeof gtag === 'function') {
+                gtag('event', eventName, {
+                    'event_category': 'engagement',
+                    'event_label': eventName
+                });
+            }
+        }
+    </script>
+        
 </style>
 <script type="application/ld+json">{
   "@context":"https://schema.org",
